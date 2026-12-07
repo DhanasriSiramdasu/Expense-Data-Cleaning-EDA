@@ -1,0 +1,18 @@
+
+Transaction_ID,Date,Category,Description,Amount,Payment_Mode
+T001,2026-11-01,Food,Lunch,250,UPI
+T002,2026-11-02,Travel,Bus ticket,150,Cash
+T003,2026-11-03,Shopping,Clothes,800,Card
+T004,2026-11-04,Food,Breakfast,300,UPI
+T005,2026-11-05,Entertainment,Movie,500,Card
+T006,2026-11-06,Travel,Auto fare,200,Cash
+T007,2026-11-07,Food,Restaurant,,UPI
+T008,2026-11-08,Shopping,Shoes,600,Card
+T009,2026-11-09,Travel,Bus ticket,150,Cash
+T010,2026-11-10,Food,Dinner,250,UPI
+T011,2026-11-11,Shopping,Bag,400,Card
+T011,2026-11-11,Shopping,Bag,400,Card
+T012,2026-11-12,Entertainment,Concert,350,UPI
+T013,2026-11-13,Food,Snacks,180,Cash
+T014,2026-11-14,Travel,Train ticket,450,UPI
+T015,2026-11-15,Shopping,Accessories,300,Card
